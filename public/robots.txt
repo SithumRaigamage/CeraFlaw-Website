@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sithumraigamage.github.io/CeraFlaw-Website/sitemap.xml
