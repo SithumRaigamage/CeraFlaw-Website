@@ -1,0 +1,54 @@
+@import "tailwindcss";
+/* Archivo variable (weight + width), Latin subset, from @fontsource-variable/archivo.
+   Served from public/fonts at a stable path so index.html can preload it. */
+@font-face {
+  font-family: "Archivo Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  src: url("/CeraFlaw-Website/fonts/archivo-latin-wdth-normal.woff2") format("woff2-variations");
+}
+
+@theme {
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-kiln: #0D131B;
+  --color-kiln-2: #151E2A;
+  --color-kiln-line: #263345;
+  --color-steel: #24466E;
+  --color-navy: #14263F;
+  --color-scan: #5CC8FF;
+  --color-porcelain: #F6F5F2;
+  --color-porcelain-2: #ECEAE4;
+  --color-mist: #D6E4F7;
+  --color-slate: #4A5868;
+  --color-pass: #16A34A;
+  --color-review: #D97706;
+  --color-fail: #DC2626;
+}
+
+html { scroll-behavior: auto; background: var(--color-kiln); }
+body { font-family: var(--font-sans); font-variation-settings: "wdth" 100; -webkit-font-smoothing: antialiased; }
+
+/* Expanded, heavy Archivo for headlines: machined, like stamped plant signage */
+.display { font-variation-settings: "wdth" 125; font-weight: 800; letter-spacing: -0.02em; line-height: 0.98; text-wrap: balance; }
+.display-mid { font-variation-settings: "wdth" 118; font-weight: 700; letter-spacing: -0.01em; line-height: 1.08; text-wrap: balance; }
+.measure { max-width: 62ch; }
+
+:focus-visible { outline: 3px solid var(--color-scan); outline-offset: 3px; border-radius: 4px; }
+
+/* Viewfinder brackets from the app mark: frame anything being "inspected" */
+.viewfinder { position: relative; }
+.viewfinder::before, .viewfinder::after,
+.viewfinder > .vf-b::before, .viewfinder > .vf-b::after {
+  content: ""; position: absolute; width: 28px; height: 28px; border-color: var(--color-scan);
+  border-style: solid; pointer-events: none; z-index: 2;
+}
+.viewfinder::before { top: -10px; left: -10px; border-width: 3px 0 0 3px; border-top-left-radius: 8px; }
+.viewfinder::after { top: -10px; right: -10px; border-width: 3px 3px 0 0; border-top-right-radius: 8px; }
+.viewfinder > .vf-b::before { bottom: -10px; left: -10px; border-width: 0 0 3px 3px; border-bottom-left-radius: 8px; }
+.viewfinder > .vf-b::after { bottom: -10px; right: -10px; border-width: 0 3px 3px 0; border-bottom-right-radius: 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
