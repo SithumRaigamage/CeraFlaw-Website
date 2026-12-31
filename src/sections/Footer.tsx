@@ -34,7 +34,7 @@ export function Footer() {
               </li>
             ))}
           </ol>
-          <p className="mt-8 text-xs text-mist/60">© 2026 CeraFlaw. Macktiles and the Macktiles logo belong to Macksons Tiles Lanka (Pvt) Ltd and are shown to credit the development partnership.</p>
+          <p className="mt-8 text-xs text-mist/60">© 2026 CeraFlaw. Macktiles is a name of Macksons Tiles Lanka (Pvt) Ltd, shown to credit the development partnership.</p>
         </div>
       </div>
     </footer>

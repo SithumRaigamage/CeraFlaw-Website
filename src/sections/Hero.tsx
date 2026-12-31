@@ -45,12 +45,7 @@ export function Hero() {
               <Icon name="github" className="h-5 w-5" /> View the code on GitHub
             </a>
           </div>
-          <p className="mt-10 flex items-center gap-3 text-sm text-mist/80">
-            <span className="grid h-9 w-9 place-items-center rounded-md bg-white p-1">
-              <img src={asset('assets/Mactiles-logo.png')} alt="" className="h-full w-full object-contain" />
-            </span>
-            Developed in partnership with Macksons Tiles Lanka
-          </p>
+          <p className="mt-10 text-sm text-mist/80">Developed in partnership with Macksons Tiles Lanka</p>
         </div>
       </div>
     </section>
