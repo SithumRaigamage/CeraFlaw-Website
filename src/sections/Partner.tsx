@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Icon } from '../components/Icons'
-import { asset, links } from '../theme/tokens'
+import { links } from '../theme/tokens'
 
 function DemoVideo() {
   const [play, setPlay] = useState(false)
@@ -34,10 +34,7 @@ export function Partner() {
     <section id="partner" className="bg-gradient-to-br from-steel to-navy py-24 text-white lg:py-32" aria-labelledby="partner-title">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-8">
         <div>
-          <div className="h-28 w-28 overflow-hidden rounded-full bg-white">
-            <img src={asset('assets/Mactiles-logo.png')} alt="Macktiles (Macksons Tiles Lanka) logo" className="h-full w-full object-contain" />
-          </div>
-          <h2 id="partner-title" className="display-mid mt-8 text-3xl sm:text-4xl">
+          <h2 id="partner-title" className="display-mid text-3xl sm:text-4xl">
             Developed in partnership with Macksons Tiles Lanka
           </h2>
           <p className="measure mt-5 leading-relaxed text-mist">
